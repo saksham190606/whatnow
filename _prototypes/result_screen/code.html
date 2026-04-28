@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "on-tertiary-fixed-variant": "#3c4d00",
+                  "tertiary": "#abd600",
+                  "outline": "#9d8ba0",
+                  "surface-container": "#1d2026",
+                  "on-primary": "#520072",
+                  "background": "#10131a",
+                  "secondary": "#e6feff",
+                  "primary-fixed-dim": "#ebb2ff",
+                  "primary": "#ebb2ff",
+                  "tertiary-fixed-dim": "#abd600",
+                  "on-background": "#e1e2eb",
+                  "surface-variant": "#32353c",
+                  "surface-bright": "#363940",
+                  "on-primary-fixed-variant": "#74009f",
+                  "surface-container-high": "#272a31",
+                  "on-secondary-fixed-variant": "#004f53",
+                  "tertiary-container": "#658000",
+                  "error-container": "#93000a",
+                  "on-tertiary-container": "#ffffff",
+                  "on-tertiary": "#283500",
+                  "secondary-container": "#00f4fe",
+                  "on-surface-variant": "#d4c0d7",
+                  "surface-container-lowest": "#0b0e14",
+                  "on-primary-container": "#ffffff",
+                  "primary-container": "#bc13fe",
+                  "surface-tint": "#ebb2ff",
+                  "surface-dim": "#10131a",
+                  "surface": "#10131a",
+                  "secondary-fixed": "#63f7ff",
+                  "on-secondary": "#003739",
+                  "on-primary-fixed": "#320047",
+                  "tertiary-fixed": "#c3f400",
+                  "surface-container-highest": "#32353c",
+                  "inverse-surface": "#e1e2eb",
+                  "on-secondary-fixed": "#002021",
+                  "inverse-primary": "#9800d0",
+                  "on-secondary-container": "#006c71",
+                  "surface-container-low": "#191c22",
+                  "primary-fixed": "#f8d8ff",
+                  "secondary-fixed-dim": "#00dce5",
+                  "error": "#ffb4ab",
+                  "on-surface": "#e1e2eb",
+                  "on-tertiary-fixed": "#161e00",
+                  "outline-variant": "#504254",
+                  "on-error-container": "#ffdad6",
+                  "inverse-on-surface": "#2e3037",
+                  "on-error": "#690005"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.25rem",
+                  "lg": "0.5rem",
+                  "xl": "0.75rem",
+                  "full": "9999px"
+          },
+          "spacing": {
+                  "container-padding": "24px",
+                  "base": "8px",
+                  "section-margin": "40px",
+                  "element-gap": "16px"
+          },
+          "fontFamily": {
+                  "h2": ["Space Grotesk"],
+                  "label-caps": ["Space Grotesk"],
+                  "body-md": ["Plus Jakarta Sans"],
+                  "body-lg": ["Plus Jakarta Sans"],
+                  "h1": ["Space Grotesk"],
+                  "h3": ["Space Grotesk"]
+          },
+          "fontSize": {
+                  "h2": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                  "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                  "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                  "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                  "h1": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                  "h3": ["24px", {"lineHeight": "32px", "fontWeight": "600"}]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .glass-card {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(20px);
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      border-left: 1px solid rgba(255, 255, 255, 0.15);
+    }
+    .neon-glow-primary {
+      box-shadow: 0 0 20px rgba(188, 19, 254, 0.4);
+    }
+    .neon-glow-teal {
+      box-shadow: 0 0 20px rgba(0, 244, 254, 0.4);
+    }
+    .inner-sheen {
+      box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.1);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen pb-32 overflow-x-hidden">
+<!-- Top App Bar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-slate-950/40 backdrop-blur-md border-b border-white/10">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#BC13FE] hover:opacity-80 transition-opacity cursor-pointer">menu</span>
+<h1 class="text-xl font-black text-[#BC13FE] drop-shadow-[0_0_8px_rgba(188,19,254,0.6)] font-['Space_Grotesk'] tracking-tight">WhatNOW</h1>
+</div>
+<div class="w-8 h-8 rounded-full overflow-hidden border border-white/20 hover:opacity-80 transition-opacity cursor-pointer">
+<img alt="User profile" data-alt="close up professional portrait of a tech-savvy young person with soft studio neon lighting in purple and teal hues" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCo_xQl-v7Z0ciHOli0ZEU9f5ameElkM8yc4SG9b9KtgQYL08g_OzExY-ny1iHH33SLPwmlxjgeEM-loPy9NpBgKwD7XeLBRJSVbDEyXvoZ5_vjlXIyOUdwedIXMtoRP9UkfV6Scho04rOtzXGFjkvKaDanISkA5bRckLSqCDWr2h_15QpK0ba07dKkO_HRTXK81nvHM73bXaCfdi2zEIBrbkBGNiSQ1sTh0c_oaqzjEx5EhL2WV3z2PJnihezbD53Iq5iyRb1HS5s"/>
+</div>
+</header>
+<main class="mt-20 px-container-padding max-w-lg mx-auto">
+<!-- Header Section -->
+<div class="text-center mb-section-margin">
+<p class="font-label-caps text-label-caps text-primary mb-2">DECISION ENGINE COMPLETE</p>
+<h2 class="font-h1 text-h1 text-white tracking-tight">Your Winner is...</h2>
+</div>
+<!-- Winning Option Card -->
+<div class="glass-card rounded-3xl p-6 mb-section-margin relative overflow-hidden inner-sheen border border-white/5">
+<div class="absolute top-0 right-0 p-4">
+<span class="material-symbols-outlined text-secondary text-4xl" data-weight="fill">verified</span>
+</div>
+<div class="flex flex-col items-center gap-6">
+<!-- Neon Confidence Score -->
+<div class="relative flex items-center justify-center">
+<div class="w-32 h-32 rounded-full border-4 border-secondary/20 flex items-center justify-center">
+<div class="w-28 h-28 rounded-full border-4 border-secondary neon-glow-teal flex flex-col items-center justify-center bg-slate-950/40">
+<span class="font-h2 text-h2 text-secondary">87%</span>
+<span class="font-label-caps text-[10px] text-secondary/70">MATCH</span>
+</div>
+</div>
+<!-- Animated pulse effect simulation -->
+<div class="absolute inset-0 rounded-full border border-secondary animate-pulse opacity-20"></div>
+</div>
+<div class="text-center">
+<h3 class="font-h2 text-h2 text-white mb-2">MacBook Pro M3</h3>
+<p class="font-body-md text-on-surface-variant max-w-[280px] mx-auto">The ultimate powerhouse for your creative workflow and long-term value.</p>
+</div>
+</div>
+</div>
+<!-- Bento Section: Why We Chose This -->
+<div class="grid grid-cols-1 gap-element-gap mb-section-margin">
+<div class="glass-card rounded-2xl p-5 inner-sheen">
+<h4 class="font-label-caps text-label-caps text-tertiary mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-base">insights</span>
+          WHY WE CHOSE THIS
+        </h4>
+<ul class="space-y-4">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<p class="font-body-md text-on-surface">Matches 100% of your <span class="text-primary font-bold">performance requirements</span> for video editing.</p>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<p class="font-body-md text-on-surface">Superior battery life compared to the Dell XPS 15 (18h vs 12h).</p>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<p class="font-body-md text-on-surface">High resale value ensures best <span class="text-tertiary font-bold">Total Cost of Ownership</span>.</p>
+</li>
+</ul>
+</div>
+<!-- Comparison Chart -->
+<div class="glass-card rounded-2xl p-5 inner-sheen">
+<h4 class="font-label-caps text-label-caps text-secondary mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-base">bar_chart</span>
+          HEAD-TO-HEAD
+        </h4>
+<div class="space-y-6">
+<!-- Item 1: Winner -->
+<div class="space-y-2">
+<div class="flex justify-between items-center">
+<span class="font-body-md font-bold text-white">MacBook Pro M3</span>
+<span class="font-label-caps text-secondary">87%</span>
+</div>
+<div class="h-3 w-full bg-slate-900 rounded-full overflow-hidden border border-white/5">
+<div class="h-full bg-gradient-to-r from-primary-container to-secondary-container neon-glow-teal" style="width: 87%"></div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="space-y-2">
+<div class="flex justify-between items-center">
+<span class="font-body-md text-on-surface-variant">Dell XPS 15</span>
+<span class="font-label-caps text-on-surface-variant">74%</span>
+</div>
+<div class="h-3 w-full bg-slate-900 rounded-full overflow-hidden border border-white/5">
+<div class="h-full bg-surface-variant" style="width: 74%"></div>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="space-y-2">
+<div class="flex justify-between items-center">
+<span class="font-body-md text-on-surface-variant">ASUS Zephyrus G14</span>
+<span class="font-label-caps text-on-surface-variant">62%</span>
+</div>
+<div class="h-3 w-full bg-slate-900 rounded-full overflow-hidden border border-white/5">
+<div class="h-full bg-surface-variant" style="width: 62%"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col gap-4 pb-12">
+<button class="w-full h-14 bg-primary-container text-white font-h3 rounded-xl flex items-center justify-center gap-2 neon-glow-primary active:scale-95 transition-transform">
+        Save Recommendation
+      </button>
+<div class="flex gap-4">
+<button class="flex-1 h-14 border border-outline-variant text-on-surface font-h3 rounded-xl hover:bg-white/5 active:scale-95 transition-all">
+          Try Again
+        </button>
+<button class="w-14 h-14 border border-outline-variant text-on-surface rounded-xl flex items-center justify-center hover:bg-white/5 active:scale-95 transition-all">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</div>
+</main>
+<!-- Bottom Nav Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 h-20 pb-safe bg-slate-950/60 backdrop-blur-lg rounded-t-[24px] border-t border-white/10 shadow-[0_-4px_20px_rgba(188,19,254,0.15)]">
+<div class="flex flex-col items-center justify-center text-slate-500 hover:text-white transition-colors cursor-pointer">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest font-medium">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#BC13FE] drop-shadow-[0_0_10px_rgba(188,19,254,0.8)] transition-transform duration-200 cursor-pointer">
+<span class="material-symbols-outlined text-3xl">add_circle</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest font-medium">New</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 hover:text-white transition-colors cursor-pointer">
+<span class="material-symbols-outlined">history</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest font-medium">History</span>
+</div>
+</nav>
+</body></html>

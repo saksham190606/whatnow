@@ -1,0 +1,176 @@
+.page {
+  padding-top: 80px;
+  padding-bottom: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero {
+  margin-top: 2rem;
+  max-width: 400px;
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(188, 19, 254, 0.15) 0%, transparent 70%);
+  z-index: -1;
+  pointer-events: none;
+}
+
+.title {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  font-weight: 900;
+  letter-spacing: -0.05em;
+  background: linear-gradient(to bottom, #fff, #999);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 20px rgba(188, 19, 254, 0.3));
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.titleSpan {
+  color: var(--primary-container);
+  filter: drop-shadow(0 0 15px var(--primary-container));
+}
+
+.subtitle {
+  color: #a0a0a0;
+  font-size: 1.125rem;
+  margin-bottom: 2rem;
+}
+
+.btnPrimary {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem 2rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+  background: var(--primary-container);
+  color: white;
+  border-radius: var(--radius-xl);
+  transition: all 0.3s ease;
+  box-shadow: 0 0 30px rgba(188, 19, 254, 0.4);
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.btnPrimary:hover {
+  transform: scale(1.02);
+}
+
+.inputHeroGroup {
+  margin-top: 1.5rem;
+  width: 100%;
+}
+
+.heroInput {
+  width: 100%;
+  padding: 1.25rem 1.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-xl);
+  color: white;
+  font-size: 1.125rem;
+  margin-bottom: 0.75rem;
+  text-align: center;
+  transition: all 0.3s;
+}
+
+.heroInput:focus {
+  outline: none;
+  border-color: var(--primary-container);
+  background: rgba(188, 19, 254, 0.05);
+  box-shadow: 0 0 15px rgba(188, 19, 254, 0.2);
+}
+
+.bentoGrid {
+  margin-top: var(--spacing-section-margin);
+  width: 100%;
+  max-width: 500px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-element-gap);
+  padding: 0 var(--spacing-container-padding);
+}
+
+.cardSmall {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 1rem;
+}
+
+.cardIcon {
+  font-size: 2rem;
+}
+
+.cardTitle {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+  text-transform: uppercase;
+}
+
+.cardDesc {
+  font-size: 1rem;
+  color: var(--on-surface);
+}
+
+.trending {
+  margin-top: var(--spacing-section-margin);
+  width: 100%;
+  max-width: 500px;
+  padding: 0 var(--spacing-container-padding);
+  text-align: left;
+}
+
+.trendingTitle {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  color: #888;
+  margin-bottom: 1rem;
+}
+
+.chipList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.chip {
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--on-surface);
+  transition: all 0.2s;
+}
+
+.chip:hover {
+  background: var(--primary-container);
+  color: #fff;
+}

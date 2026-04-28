@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.03);
+      backdrop-filter: blur(20px);
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      border-left: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .glow-purple {
+      box-shadow: 0 0 15px rgba(188, 19, 254, 0.4);
+    }
+    .glow-teal {
+      box-shadow: 0 0 15px rgba(0, 244, 254, 0.4);
+    }
+  </style>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-tertiary-fixed-variant": "#3c4d00",
+            "tertiary": "#abd600",
+            "outline": "#9d8ba0",
+            "surface-container": "#1d2026",
+            "on-primary": "#520072",
+            "background": "#10131a",
+            "secondary": "#e6feff",
+            "primary-fixed-dim": "#ebb2ff",
+            "primary": "#ebb2ff",
+            "tertiary-fixed-dim": "#abd600",
+            "on-background": "#e1e2eb",
+            "surface-variant": "#32353c",
+            "surface-bright": "#363940",
+            "on-primary-fixed-variant": "#74009f",
+            "surface-container-high": "#272a31",
+            "on-secondary-fixed-variant": "#004f53",
+            "tertiary-container": "#658000",
+            "error-container": "#93000a",
+            "on-tertiary-container": "#ffffff",
+            "on-tertiary": "#283500",
+            "secondary-container": "#00f4fe",
+            "on-surface-variant": "#d4c0d7",
+            "surface-container-lowest": "#0b0e14",
+            "on-primary-container": "#ffffff",
+            "primary-container": "#bc13fe",
+            "surface-tint": "#ebb2ff",
+            "surface-dim": "#10131a",
+            "surface": "#10131a",
+            "secondary-fixed": "#63f7ff",
+            "on-secondary": "#003739",
+            "on-primary-fixed": "#320047",
+            "tertiary-fixed": "#c3f400",
+            "surface-container-highest": "#32353c",
+            "inverse-surface": "#e1e2eb",
+            "on-secondary-fixed": "#002021",
+            "inverse-primary": "#9800d0",
+            "on-secondary-container": "#006c71",
+            "surface-container-low": "#191c22",
+            "primary-fixed": "#f8d8ff",
+            "secondary-fixed-dim": "#00dce5",
+            "error": "#ffb4ab",
+            "on-surface": "#e1e2eb",
+            "on-tertiary-fixed": "#161e00",
+            "outline-variant": "#504254",
+            "on-error-container": "#ffdad6",
+            "inverse-on-surface": "#2e3037",
+            "on-error": "#690005"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "container-padding": "24px",
+            "base": "8px",
+            "section-margin": "40px",
+            "element-gap": "16px"
+          },
+          "fontFamily": {
+            "h2": ["Space Grotesk"],
+            "label-caps": ["Space Grotesk"],
+            "body-md": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "h1": ["Space Grotesk"],
+            "h3": ["Space Grotesk"]
+          },
+          "fontSize": {
+            "h2": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+            "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+            "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+            "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+            "h1": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+            "h3": ["24px", {"lineHeight": "32px", "fontWeight": "600"}]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background min-h-screen font-body-md overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-slate-950/40 backdrop-blur-md border-b border-white/10">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-background cursor-pointer hover:opacity-80 transition-opacity" data-icon="menu">menu</span>
+<h1 class="font-h1 text-xl font-black text-[#BC13FE] drop-shadow-[0_0_8px_rgba(188,19,254,0.6)] font-['Space_Grotesk'] tracking-tight">WhatNOW</h1>
+</div>
+<div class="w-8 h-8 rounded-full overflow-hidden border border-primary-container/30">
+<img alt="User profile" data-alt="close up headshot portrait of a stylish person with neon lighting reflections on their skin and a futuristic aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB28-CScek5ktAoSSe1Yp8COyX6lMtnE63fwXpDnOJoJkUxC4YpdSYs_PeVA1Oz4SnWCaDxfhgFzfvhVD-IvAT1EMUOtBKgnyY1RzWcMxDnr4e226BMTIeHEJfBQatevpZENYB0fBmLNYHKpBQHYcjylhiMRfZ2Fc0oBlNhMqi9NhxX3qJXAaSbuiMudJmFl22SsYD85PWIt1XnF5bg3StKd9V1edeqYo1__P7GUdA4x5is6UWffSLxKUTFsgzeyWRJcp5iH0FC2HU"/>
+</div>
+</header>
+<main class="pt-24 pb-32 px-container-padding max-w-2xl mx-auto">
+<!-- Screen Header & Search -->
+<section class="mb-section-margin">
+<h2 class="font-h2 text-h2 mb-element-gap text-on-background">Decision History</h2>
+<!-- Search Bar -->
+<div class="relative glass-card rounded-xl p-1 flex items-center group focus-within:ring-2 ring-[#BC13FE]/50 transition-all">
+<span class="material-symbols-outlined ml-3 text-slate-500" data-icon="search">search</span>
+<input class="bg-transparent border-none focus:ring-0 w-full text-body-md placeholder:text-slate-500 py-3 px-3 text-on-background" placeholder="Search past decisions..." type="text"/>
+</div>
+</section>
+<!-- History Feed -->
+<div class="space-y-element-gap">
+<!-- History Item 1 -->
+<div class="glass-card rounded-2xl p-5 relative overflow-hidden group hover:scale-[1.02] transition-transform duration-300 cursor-pointer">
+<div class="absolute top-0 right-0 p-4">
+<div class="flex flex-col items-end">
+<span class="font-label-caps text-label-caps text-secondary-container mb-1">CONFIDENCE</span>
+<div class="flex items-center gap-2">
+<div class="h-1.5 w-16 bg-white/10 rounded-full overflow-hidden">
+<div class="h-full bg-secondary-container glow-teal" style="width: 92%"></div>
+</div>
+<span class="font-h3 text-sm text-secondary-container">92%</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-slate-500">MAY 24, 2024</span>
+<h3 class="font-h3 text-h3 text-on-background leading-tight">Best Laptop</h3>
+<div class="mt-4 flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-primary-container flex items-center justify-center glow-purple">
+<span class="material-symbols-outlined text-white" data-icon="military_tech" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+</div>
+<div>
+<span class="font-label-caps text-slate-500 text-[10px]">WINNER</span>
+<p class="font-body-lg font-bold text-primary">MacBook Pro M3 Max</p>
+</div>
+</div>
+</div>
+</div>
+<!-- History Item 2 -->
+<div class="glass-card rounded-2xl p-5 relative overflow-hidden group hover:scale-[1.02] transition-transform duration-300 cursor-pointer">
+<div class="absolute top-0 right-0 p-4">
+<div class="flex flex-col items-end">
+<span class="font-label-caps text-label-caps text-secondary-container mb-1">CONFIDENCE</span>
+<div class="flex items-center gap-2">
+<div class="h-1.5 w-16 bg-white/10 rounded-full overflow-hidden">
+<div class="h-full bg-secondary-container glow-teal" style="width: 78%"></div>
+</div>
+<span class="font-h3 text-sm text-secondary-container">78%</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-slate-500">MAY 21, 2024</span>
+<h3 class="font-h3 text-h3 text-on-background leading-tight">Weekend Getaway</h3>
+<div class="mt-4 flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-primary-container flex items-center justify-center glow-purple">
+<span class="material-symbols-outlined text-white" data-icon="military_tech" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+</div>
+<div>
+<span class="font-label-caps text-slate-500 text-[10px]">WINNER</span>
+<p class="font-body-lg font-bold text-primary">Kyoto, Japan</p>
+</div>
+</div>
+</div>
+</div>
+<!-- History Item 3 -->
+<div class="glass-card rounded-2xl p-5 relative overflow-hidden group hover:scale-[1.02] transition-transform duration-300 cursor-pointer opacity-80">
+<div class="absolute top-0 right-0 p-4">
+<div class="flex flex-col items-end">
+<span class="font-label-caps text-label-caps text-secondary-container mb-1">CONFIDENCE</span>
+<div class="flex items-center gap-2">
+<div class="h-1.5 w-16 bg-white/10 rounded-full overflow-hidden">
+<div class="h-full bg-secondary-container glow-teal" style="width: 65%"></div>
+</div>
+<span class="font-h3 text-sm text-secondary-container">65%</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-slate-500">MAY 15, 2024</span>
+<h3 class="font-h3 text-h3 text-on-background leading-tight">Investment Strategy</h3>
+<div class="mt-4 flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-primary-container flex items-center justify-center glow-purple">
+<span class="material-symbols-outlined text-white" data-icon="military_tech" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+</div>
+<div>
+<span class="font-label-caps text-slate-500 text-[10px]">WINNER</span>
+<p class="font-body-lg font-bold text-primary">Tech Index Funds</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Empty State / Load More Decor -->
+<div class="py-element-gap flex flex-col items-center justify-center text-slate-500">
+<span class="material-symbols-outlined text-4xl opacity-20" data-icon="blur_on">blur_on</span>
+<p class="text-label-caps mt-2">End of History</p>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 h-20 pb-safe bg-slate-950/60 backdrop-blur-lg rounded-t-[24px] border-t border-white/10 shadow-[0_-4px_20px_rgba(188,19,254,0.15)]">
+<!-- Home Tab -->
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest font-medium mt-1">Home</span>
+</a>
+<!-- New Tab -->
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest font-medium mt-1">New</span>
+</a>
+<!-- History Tab (Active) -->
+<a class="flex flex-col items-center justify-center text-[#BC13FE] drop-shadow-[0_0_10px_rgba(188,19,254,0.8)] scale-110 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="history" style="font-variation-settings: 'FILL' 1;">history</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest font-medium mt-1">History</span>
+</a>
+</nav>
+<!-- Background Decorative Glows -->
+<div class="fixed top-[-10%] right-[-10%] w-[50%] h-[50%] bg-[#BC13FE]/10 blur-[120px] rounded-full pointer-events-none z-[-1]"></div>
+<div class="fixed bottom-[-10%] left-[-10%] w-[60%] h-[60%] bg-[#00f4fe]/5 blur-[120px] rounded-full pointer-events-none z-[-1]"></div>
+</body></html>

@@ -1,0 +1,227 @@
+.page {
+  padding-top: 80px;
+  padding-bottom: 120px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+  max-width: 500px;
+  margin: 0 auto;
+  padding-left: var(--spacing-container-padding);
+  padding-right: var(--spacing-container-padding);
+}
+
+.stepLabel {
+  font-family: var(--font-heading);
+  color: var(--primary);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.75rem;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.titleWrapper {
+  margin-bottom: 0.5rem;
+}
+
+.title {
+  color: #fff;
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  transition: opacity 0.2s;
+}
+
+.title:hover {
+  opacity: 0.8;
+}
+
+.titleInput {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid var(--primary-container);
+  color: white;
+  font-size: 2.5rem;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  width: 100%;
+  outline: none;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: var(--on-surface-variant);
+  font-size: 1.125rem;
+}
+
+.inputGroup {
+  position: relative;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.inputWrapper {
+  display: flex;
+  align-items: center;
+  background: var(--surface-container-high);
+  border-radius: var(--radius-xl);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.5rem 0.5rem 0.5rem 1rem;
+}
+
+.inputField {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 1.125rem;
+  width: 100%;
+  outline: none;
+}
+
+.inputField::placeholder {
+  color: #666;
+}
+
+.addButton {
+  background: var(--primary-container);
+  color: white;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform 0.2s;
+}
+
+.addButton:hover {
+  transform: scale(1.05);
+}
+
+.listHint {
+  text-align: center;
+  color: #666;
+  font-size: 0.75rem;
+  font-style: italic;
+  font-family: var(--font-heading);
+  letter-spacing: 0.1em;
+}
+
+.optionsGrid {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.optionCard {
+  border-radius: var(--radius-xl);
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.optionInfo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.optionIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-lg);
+  background: rgba(235, 178, 255, 0.1);
+  border: 1px solid rgba(235, 178, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+}
+
+.optionName {
+  font-size: 1.125rem;
+  color: white;
+}
+
+.deleteBtn {
+  color: #666;
+  padding: 0.5rem;
+  transition: color 0.2s;
+}
+
+.deleteBtn:hover {
+  color: var(--error);
+}
+
+.emptyState {
+  border: 2px dashed rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius-xl);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  text-align: center;
+}
+
+.emptyStateIcon {
+  color: #444;
+  font-size: 2rem;
+}
+
+.emptyStateText {
+  color: #666;
+  font-size: 0.625rem;
+  text-transform: uppercase;
+  font-family: var(--font-heading);
+}
+
+.lockButtonWrapper {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding-bottom: 5rem; /* above nav */
+  pointer-events: none;
+  display: flex;
+  justify-content: center;
+  z-index: 40;
+}
+
+.lockButtonInner {
+  width: 100%;
+  max-width: 500px;
+  padding: 0 var(--spacing-container-padding);
+  pointer-events: auto;
+}
+
+.lockButton {
+  width: 100%;
+  background: var(--primary-container);
+  color: white;
+  height: 64px;
+  border-radius: var(--radius-2xl);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 1.25rem;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  box-shadow: 0 8px 32px rgba(188, 19, 254, 0.4);
+  transition: opacity 0.3s, transform 0.2s;
+}
+
+.lockButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  box-shadow: none;
+}

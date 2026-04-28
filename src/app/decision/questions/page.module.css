@@ -1,0 +1,269 @@
+.page {
+  padding-top: 80px;
+  padding-bottom: 120px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+  max-width: 500px;
+  margin: 0 auto;
+  padding-left: var(--spacing-container-padding);
+  padding-right: var(--spacing-container-padding);
+}
+
+.progressSection {
+  margin-top: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.progressLabels {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 0.5rem;
+}
+
+.stepLabel {
+  font-family: var(--font-heading);
+  color: var(--primary);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.75rem;
+}
+
+.percentageLabel {
+  font-family: var(--font-heading);
+  color: #666;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+}
+
+.progressBarContainer {
+  height: 8px;
+  width: 100%;
+  background: var(--surface-container);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  position: relative;
+}
+
+.progressBarFill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary-container), var(--secondary-container));
+  border-radius: var(--radius-full);
+  box-shadow: 0 0 20px rgba(188, 19, 254, 0.3);
+  transition: width 0.3s ease;
+}
+
+.questionCard {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 2.5rem;
+}
+
+.questionGlow {
+  position: absolute;
+  top: -48px;
+  right: -48px;
+  width: 96px;
+  height: 96px;
+  background: rgba(235, 178, 255, 0.1);
+  filter: blur(24px);
+  border-radius: 50%;
+  transition: all 0.3s;
+}
+
+.questionCard:hover .questionGlow {
+  background: rgba(235, 178, 255, 0.2);
+}
+
+.questionTitle {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Slider */
+.sliderWrapper {
+  padding: 1rem 0;
+}
+
+.sliderHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.sliderValue {
+  font-size: 1.5rem;
+  color: var(--secondary-container);
+}
+
+.sliderLabel {
+  font-size: 0.75rem;
+  color: #666;
+  letter-spacing: 0.1em;
+  font-family: var(--font-heading);
+}
+
+.rangeInput {
+  width: 100%;
+  height: 6px;
+  background: var(--surface-variant);
+  border-radius: var(--radius-lg);
+  -webkit-appearance: none;
+  appearance: none;
+  outline: none;
+}
+
+.rangeInput::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  background: var(--secondary-container);
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 0 12px var(--secondary-container);
+}
+
+.sliderStops {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1rem;
+  font-size: 0.625rem;
+  color: #666;
+  font-family: var(--font-heading);
+  letter-spacing: 0.1em;
+}
+
+/* Chips */
+.chipsWrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-element-gap);
+}
+
+.chipBtn {
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #ccc;
+  font-family: var(--font-heading);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.2s;
+  text-transform: uppercase;
+}
+
+.chipBtn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.chipSelected {
+  background: var(--primary-container);
+  color: white;
+  border-color: rgba(235, 178, 255, 0.5);
+  box-shadow: 0 0 15px rgba(188, 19, 254, 0.5);
+  transform: scale(1.05);
+}
+
+.chipSelected:hover {
+  background: var(--primary-container);
+}
+
+.chipIcon {
+  font-size: 1.125rem;
+}
+
+/* Loading state */
+.loadingBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 0;
+  gap: 2rem;
+  position: relative;
+}
+
+.spinner {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.spinnerInner1 {
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(235, 178, 255, 0.1);
+  border-top: 3px solid var(--primary);
+  border-radius: 50%;
+  animation: spin 2s cubic-bezier(0.68, -0.55, 0.27, 1.55) infinite;
+}
+
+.spinnerInner2 {
+  position: absolute;
+  inset: 15px;
+  border: 1px solid rgba(0, 244, 254, 0.1);
+  border-bottom: 3px solid var(--secondary);
+  border-radius: 50%;
+  animation: spin 1.5s cubic-bezier(0.68, -0.55, 0.27, 1.55) infinite reverse;
+}
+
+.spinnerInner3 {
+  position: absolute;
+  inset: 30px;
+  border: 1px solid rgba(171, 214, 0, 0.1);
+  border-left: 3px solid var(--tertiary);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.loadingText {
+  color: var(--primary);
+  font-family: var(--font-heading);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  text-shadow: 0 0 10px rgba(188, 19, 254, 0.5);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(0.95); }
+}
+
+/* Button */
+.mainActionBtn {
+  width: 100%;
+  padding: 1.25rem;
+  border-radius: var(--radius-lg);
+  background: var(--primary-container);
+  color: white;
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  box-shadow: 0 0 20px rgba(188, 19, 254, 0.4);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  transition: all 0.2s;
+  margin-top: auto;
+}

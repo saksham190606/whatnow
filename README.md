@@ -1,36 +1,46 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# WhatNOW - Smart Decision Maker
 
-## Getting Started
+WhatNOW is a mobile-first, AI-native decision-making application built with Next.js, Framer Motion, and Capacitor. It helps you settle dilemmas by calculating scores based on multiple weighted factors like budget, urgency, and specific use cases.
 
-First, run the development server:
+## ✨ Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Dynamic Decision Flow**: Custom titles and trending topic shortcuts.
+- **Weighted Scoring Engine**: Calculates the best choice based on your priorities.
+- **Glassmorphic UI**: Premium dark-mode design with smooth animations.
+- **Mobile Ready**: Built-in Capacitor support for Android and iOS.
+- **Web Share API**: Share your winners directly with friends.
+- **Local History**: Keep track of all your past decisions.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Getting Started
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Web Development
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. Run the development server:
+   ```bash
+   npm run dev
+   ```
+3. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Mobile (Android)
+This project is already configured for Android Studio.
+1. Build the static site:
+   ```bash
+   npm run build
+   ```
+2. Sync with Android project:
+   ```bash
+   npx cap sync
+   ```
+3. Open the `android` folder in Android Studio and build your APK.
 
-## Learn More
+## 🛠️ Tech Stack
+- **Frontend**: Next.js 15+, React 19, Tailwind CSS
+- **Animations**: Framer Motion
+- **Native Bridge**: Capacitor 7
+- **Design System**: Custom Glassmorphism
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📝 License
+MIT

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#3c4d00",
+                    "tertiary": "#abd600",
+                    "outline": "#9d8ba0",
+                    "surface-container": "#1d2026",
+                    "on-primary": "#520072",
+                    "background": "#10131a",
+                    "secondary": "#e6feff",
+                    "primary-fixed-dim": "#ebb2ff",
+                    "primary": "#ebb2ff",
+                    "tertiary-fixed-dim": "#abd600",
+                    "on-background": "#e1e2eb",
+                    "surface-variant": "#32353c",
+                    "surface-bright": "#363940",
+                    "on-primary-fixed-variant": "#74009f",
+                    "surface-container-high": "#272a31",
+                    "on-secondary-fixed-variant": "#004f53",
+                    "tertiary-container": "#658000",
+                    "error-container": "#93000a",
+                    "on-tertiary-container": "#ffffff",
+                    "on-tertiary": "#283500",
+                    "secondary-container": "#00f4fe",
+                    "on-surface-variant": "#d4c0d7",
+                    "surface-container-lowest": "#0b0e14",
+                    "on-primary-container": "#ffffff",
+                    "primary-container": "#bc13fe",
+                    "surface-tint": "#ebb2ff",
+                    "surface-dim": "#10131a",
+                    "surface": "#10131a",
+                    "secondary-fixed": "#63f7ff",
+                    "on-secondary": "#003739",
+                    "on-primary-fixed": "#320047",
+                    "tertiary-fixed": "#c3f400",
+                    "surface-container-highest": "#32353c",
+                    "inverse-surface": "#e1e2eb",
+                    "on-secondary-fixed": "#002021",
+                    "inverse-primary": "#9800d0",
+                    "on-secondary-container": "#006c71",
+                    "surface-container-low": "#191c22",
+                    "primary-fixed": "#f8d8ff",
+                    "secondary-fixed-dim": "#00dce5",
+                    "error": "#ffb4ab",
+                    "on-surface": "#e1e2eb",
+                    "on-tertiary-fixed": "#161e00",
+                    "outline-variant": "#504254",
+                    "on-error-container": "#ffdad6",
+                    "inverse-on-surface": "#2e3037",
+                    "on-error": "#690005"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-padding": "24px",
+                    "base": "8px",
+                    "section-margin": "40px",
+                    "element-gap": "16px"
+            },
+            "fontFamily": {
+                    "h2": ["Space Grotesk"],
+                    "label-caps": ["Space Grotesk"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "h1": ["Space Grotesk"],
+                    "h3": ["Space Grotesk"]
+            },
+            "fontSize": {
+                    "h2": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "h1": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "h3": ["24px", {"lineHeight": "32px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.1);
+        }
+        .neon-glow {
+            box-shadow: 0 0 15px rgba(188, 19, 254, 0.4);
+        }
+        .neon-border {
+            border: 1px solid rgba(188, 19, 254, 0.3);
+        }
+        .bg-mesh {
+            background: radial-gradient(circle at 0% 0%, rgba(188, 19, 254, 0.15) 0%, transparent 50%),
+                        radial-gradient(circle at 100% 100%, rgba(0, 244, 254, 0.1) 0%, transparent 50%);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen selection:bg-primary-container selection:text-white overflow-x-hidden">
+<!-- Top Navigation Shell -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-slate-950/40 backdrop-blur-md border-b border-white/10">
+<div class="flex items-center gap-4">
+<button class="text-on-background hover:opacity-80 transition-opacity tap-reactive scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<span class="text-xl font-black text-[#BC13FE] drop-shadow-[0_0_8px_rgba(188,19,254,0.6)] font-['Space_Grotesk'] tracking-tight">WhatNOW</span>
+</div>
+<div class="w-10 h-10 rounded-full border border-white/20 overflow-hidden">
+<img alt="User profile" class="w-full h-full object-cover" data-alt="Close-up portrait of a young man with a friendly expression in soft studio lighting against a dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiVt8p_sbrpLB45xA2f4xVtqBEQpqGW9kBuQih12WCJds43xtFNgR2kcG_cvUApLTSK8-fmVLLvvXfwzLkcxYvOuK97IMmnAFY5O0rP54AzcX4IP_xd39Jn8Mp_Wvv0R61RTjeYL64-VkM3xm2CJps4SkAQmlJqB6MxjLEhoZABO2S4MFSrjFSJ1S5UabGnvOsv6RrOtRIK4K8CuUMXovS2wOKls-6G3-S6VzTLrLT_V9pdacnxAm-a4xHGrPo6_HVVDeOTxqA2Ww"/>
+</div>
+</header>
+<main class="pt-24 pb-32 px-container-padding max-w-lg mx-auto bg-mesh min-h-screen">
+<!-- Header Section -->
+<section class="mb-section-margin">
+<span class="font-label-caps text-primary uppercase tracking-[0.2em] mb-2 block">Step 02</span>
+<h1 class="font-h1 text-white mb-4">What's in the mix?</h1>
+<p class="text-on-surface-variant font-body-lg">Add the options you're torn between. Don't worry, we won't tell the Dell fans.</p>
+</section>
+<!-- Input Area -->
+<section class="mb-element-gap space-y-element-gap">
+<div class="relative group">
+<div class="absolute -inset-1 bg-gradient-to-r from-primary-container to-secondary-container rounded-xl blur opacity-20 group-focus-within:opacity-40 transition-opacity"></div>
+<div class="relative flex items-center bg-surface-container-high rounded-xl border border-white/10 p-2 pl-4">
+<input class="bg-transparent border-none focus:ring-0 text-white font-body-lg w-full placeholder:text-slate-600" placeholder="Type an option..." type="text"/>
+<button class="bg-primary-container hover:bg-primary text-white w-12 h-12 rounded-lg flex items-center justify-center transition-all active:scale-90 neon-glow">
+<span class="material-symbols-outlined text-2xl font-bold" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<p class="text-center font-label-caps text-slate-500 italic">"The more the merrier... or just more confusing."</p>
+</section>
+<!-- Options Grid (Bento/Asymmetric style cards) -->
+<section class="grid grid-cols-1 gap-4 mt-8">
+<!-- Card 1 -->
+<div class="glass-card rounded-2xl p-4 flex items-center justify-between group">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="laptop_mac">laptop_mac</span>
+</div>
+<div>
+<h3 class="font-h3 text-white text-lg">MacBook Pro M3</h3>
+<p class="text-xs text-slate-500 font-label-caps">The Shiny Choice</p>
+</div>
+</div>
+<button class="p-2 text-slate-500 hover:text-error transition-colors">
+<span class="material-symbols-outlined" data-icon="delete">delete</span>
+</button>
+</div>
+<!-- Card 2 -->
+<div class="glass-card rounded-2xl p-4 flex items-center justify-between group">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-tertiary/10 border border-tertiary/20 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined" data-icon="laptop_windows">laptop_windows</span>
+</div>
+<div>
+<h3 class="font-h3 text-white text-lg">Dell XPS 15</h3>
+<p class="text-xs text-slate-500 font-label-caps">The Reliable One</p>
+</div>
+</div>
+<button class="p-2 text-slate-500 hover:text-error transition-colors">
+<span class="material-symbols-outlined" data-icon="delete">delete</span>
+</button>
+</div>
+<!-- Card 3 (Empty State Shadow) -->
+<div class="border-2 border-dashed border-white/5 rounded-2xl p-6 flex flex-col items-center justify-center gap-2">
+<span class="material-symbols-outlined text-slate-700 text-3xl" data-icon="auto_awesome">auto_awesome</span>
+<p class="text-slate-600 font-label-caps text-[10px]">Add a 3rd option to unlock chaos mode</p>
+</div>
+</section>
+<!-- Progress/Stats subtle bento card -->
+<section class="mt-8">
+<div class="glass-card rounded-2xl p-6 border-l-4 border-l-secondary-container">
+<div class="flex justify-between items-end mb-4">
+<div>
+<p class="text-secondary-container font-label-caps text-[10px] mb-1">DECISION LOAD</p>
+<h4 class="text-white font-h3 text-xl">42% Prepared</h4>
+</div>
+<span class="material-symbols-outlined text-secondary-container text-2xl" data-icon="bolt" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</div>
+<div class="h-2 w-full bg-slate-900 rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-primary-container to-secondary-container w-[42%] neon-glow"></div>
+</div>
+</div>
+</section>
+</main>
+<!-- Fixed Bottom Action & Navigation -->
+<div class="fixed bottom-0 left-0 w-full z-50 pointer-events-none">
+<!-- Floating Primary Button -->
+<div class="max-w-lg mx-auto px-container-padding pb-24 pointer-events-auto">
+<button class="w-full bg-primary-container text-white h-16 rounded-2xl flex items-center justify-center gap-3 font-h3 text-xl shadow-[0_8px_32px_rgba(188,19,254,0.4)] active:scale-95 transition-transform">
+<span>Lock it in</span>
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<!-- Navigation Bar -->
+<nav class="bg-slate-950/60 backdrop-blur-lg rounded-t-[24px] border-t border-white/10 h-20 flex justify-around items-center px-4 pb-safe pointer-events-auto">
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#BC13FE] drop-shadow-[0_0_10px_rgba(188,19,254,0.8)]" href="#">
+<span class="material-symbols-outlined mb-1 text-3xl" data-icon="add_circle" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest font-medium">New</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="history">history</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest font-medium">History</span>
+</a>
+</nav>
+</div>
+</body></html>

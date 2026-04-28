@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>WhatNOW - Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@300;400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-sheen {
+            position: relative;
+        }
+        .glass-sheen::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            padding: 1px;
+            background: linear-gradient(135deg, rgba(255,255,255,0.2) 0%, rgba(255,255,255,0) 50%, rgba(255,255,255,0.05) 100%);
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            pointer-events: none;
+        }
+        .neon-glow-purple {
+            box-shadow: 0 0 20px rgba(188, 19, 254, 0.4);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-fixed-variant": "#3c4d00",
+                      "tertiary": "#abd600",
+                      "outline": "#9d8ba0",
+                      "surface-container": "#1d2026",
+                      "on-primary": "#520072",
+                      "background": "#10131a",
+                      "secondary": "#e6feff",
+                      "primary-fixed-dim": "#ebb2ff",
+                      "primary": "#ebb2ff",
+                      "tertiary-fixed-dim": "#abd600",
+                      "on-background": "#e1e2eb",
+                      "surface-variant": "#32353c",
+                      "surface-bright": "#363940",
+                      "on-primary-fixed-variant": "#74009f",
+                      "surface-container-high": "#272a31",
+                      "on-secondary-fixed-variant": "#004f53",
+                      "tertiary-container": "#658000",
+                      "error-container": "#93000a",
+                      "on-tertiary-container": "#ffffff",
+                      "on-tertiary": "#283500",
+                      "secondary-container": "#00f4fe",
+                      "on-surface-variant": "#d4c0d7",
+                      "surface-container-lowest": "#0b0e14",
+                      "on-primary-container": "#ffffff",
+                      "primary-container": "#bc13fe",
+                      "surface-tint": "#ebb2ff",
+                      "surface-dim": "#10131a",
+                      "surface": "#10131a",
+                      "secondary-fixed": "#63f7ff",
+                      "on-secondary": "#003739",
+                      "on-primary-fixed": "#320047",
+                      "tertiary-fixed": "#c3f400",
+                      "surface-container-highest": "#32353c",
+                      "inverse-surface": "#e1e2eb",
+                      "on-secondary-fixed": "#002021",
+                      "inverse-primary": "#9800d0",
+                      "on-secondary-container": "#006c71",
+                      "surface-container-low": "#191c22",
+                      "primary-fixed": "#f8d8ff",
+                      "secondary-fixed-dim": "#00dce5",
+                      "error": "#ffb4ab",
+                      "on-surface": "#e1e2eb",
+                      "on-tertiary-fixed": "#161e00",
+                      "outline-variant": "#504254",
+                      "on-error-container": "#ffdad6",
+                      "inverse-on-surface": "#2e3037",
+                      "on-error": "#690005"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "container-padding": "24px",
+                      "base": "8px",
+                      "section-margin": "40px",
+                      "element-gap": "16px"
+              },
+              "fontFamily": {
+                      "h2": ["Space Grotesk"],
+                      "label-caps": ["Space Grotesk"],
+                      "body-md": ["Plus Jakarta Sans"],
+                      "body-lg": ["Plus Jakarta Sans"],
+                      "h1": ["Space Grotesk"],
+                      "h3": ["Space Grotesk"]
+              },
+              "fontSize": {
+                      "h2": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "h1": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "h3": ["24px", {"lineHeight": "32px", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen selection:bg-primary-container selection:text-white overflow-x-hidden">
+<!-- Top Navigation Shell -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-slate-950/40 backdrop-blur-md border-b border-white/10">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#BC13FE]" data-icon="menu">menu</span>
+</div>
+<div class="font-['Space_Grotesk'] font-bold tracking-tight text-xl font-black text-[#BC13FE] drop-shadow-[0_0_8px_rgba(188,19,254,0.6)]">
+            DecideX
+        </div>
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full overflow-hidden border border-white/20">
+<img alt="Profile" class="w-full h-full object-cover" data-alt="close up profile photo of a trendy person with neon lighting highlights on their face against a dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClA0M9t6i7M2JbxsmXC1nEB-SCA4DMrvHiAoWJ9om_Y6Cd0SNt6z6v1GmFxunr3qNMkYEsqIlXlwtoD8c-v-0rgHkEgY43rPrBuhY8MMsD_Z5SUdK77Y2K0223q34bUUPCJdtGMLBTMaOhdDUtIVhiC-nL7_pFJ-q-EidpRugBHl3QvAuwUbV2CbGtYpHn9BS28SHkPE47t-B64FyX51SJiTo6E_P5RjEdbRG7RSFJ53nwETevj6qGj4V5QN0loXLxFIaiXIbRDzs"/>
+</div>
+</div>
+</nav>
+<!-- Background Elements -->
+<div class="fixed inset-0 overflow-hidden pointer-events-none -z-10">
+<div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-primary/20 blur-[120px] rounded-full"></div>
+<div class="absolute bottom-[-5%] right-[-5%] w-[30%] h-[30%] bg-secondary-container/10 blur-[100px] rounded-full"></div>
+<div class="absolute top-[20%] right-[10%] w-[20%] h-[20%] bg-tertiary/10 blur-[80px] rounded-full"></div>
+</div>
+<!-- Main Canvas -->
+<main class="relative pt-32 pb-40 px-container-padding flex flex-col items-center justify-center min-h-screen text-center">
+<!-- Hero Section -->
+<div class="max-w-md w-full space-y-8">
+<div class="space-y-4">
+<h1 class="font-h1 text-h1 text-on-background tracking-tighter sm:text-6xl">WhatNO<span class="text-primary-container">W</span></h1>
+<p class="font-body-lg text-body-lg text-slate-400">
+                    Confused? Let’s fix that.
+                </p>
+</div>
+<!-- Central CTA Button -->
+<div class="pt-8">
+<button class="relative group inline-flex items-center justify-center px-8 py-5 font-h3 text-h3 bg-primary-container text-white rounded-xl transition-all duration-300 hover:scale-105 active:scale-95 shadow-[0_0_30px_rgba(188,19,254,0.5)]">
+<span class="relative z-10">Start a Decision</span>
+<div class="absolute inset-0 rounded-xl bg-white/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="absolute -inset-1 bg-primary-container blur-xl opacity-40 group-hover:opacity-70 transition-opacity"></div>
+</button>
+</div>
+</div>
+<!-- Secondary Content: Decision Bento Grid -->
+<div class="mt-section-margin w-full max-w-lg grid grid-cols-2 gap-4">
+<!-- Glass Card 1 -->
+<div class="col-span-1 p-6 rounded-2xl bg-white/5 backdrop-blur-xl glass-sheen border border-white/5 flex flex-col items-start text-left gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="bolt">bolt</span>
+<div>
+<div class="font-label-caps text-label-caps text-primary mb-1">QUICK MODE</div>
+<div class="font-body-md text-on-surface">Instant choices for daily dilemmas</div>
+</div>
+</div>
+<!-- Glass Card 2 -->
+<div class="col-span-1 p-6 rounded-2xl bg-white/5 backdrop-blur-xl glass-sheen border border-white/5 flex flex-col items-start text-left gap-4">
+<span class="material-symbols-outlined text-secondary-container" data-icon="groups">groups</span>
+<div>
+<div class="font-label-caps text-label-caps text-secondary-container mb-1">GROUP VOTE</div>
+<div class="font-body-md text-on-surface">Settle it with the squad</div>
+</div>
+</div>
+<!-- Glass Card 3 (Wide) -->
+<div class="col-span-2 p-6 rounded-2xl bg-white/5 backdrop-blur-xl glass-sheen border border-white/5 flex items-center justify-between text-left gap-4">
+<div class="flex flex-col gap-2">
+<div class="font-label-caps text-label-caps text-tertiary uppercase">Active Decision</div>
+<div class="font-h3 text-h3">Where to eat dinner?</div>
+<div class="flex items-center gap-2">
+<div class="flex -space-x-2">
+<img alt="user" class="w-6 h-6 rounded-full border border-background" data-alt="headshot of a smiling young man in a blue hoodie" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2dyGFYn7IlBnt9pM9azvRSTKXtR1K_WdbCY08rALVNIEP0FzppUGmaefOzmEckFoxOnE4cswhM9NoYs9_alNFFze3APpj1vMBmdFzHcz-NnfDJ9_nzA30j8QvIxERQu1ctrJh84QwU0fVVABXLdtoIs8bbusmBDvmaVSGFs9uLdU0lJk1UB2dDkN8UP0KP3_FRpcLeOLogI_nxf8KZt0oa9wC1ZZQaUrpd6eS1Hd4e25WE3nshhab4foxweo2Dl8FX35QYdvRfOw"/>
+<img alt="user" class="w-6 h-6 rounded-full border border-background" data-alt="headshot of a young woman with pink hair and headphones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrDd4UBM0beEz1vNhG7Dn0F1bJMqL0jjnNs4x_JCylEccStJPs-YKdhaimJoPAIx5kzkgIiafi05nKqmcZQyKOw3WO3B4ecTryMbpZq6cA-FkjDfBb0BBq-RJL397ka5o_aH8-Tlu_mzPRI0nSZO47R_sfXvmhPOLUFJvMk7ckuyL8hefoubD_Fl5Hc8sj7wGfq6dz7EuszkNsv2QOe9jHub0Ra7dlmU4gzwJWAZeCWWWGtoaNRk5W7qkazF4CZLrSTNcVMajpKWA"/>
+<div class="w-6 h-6 rounded-full bg-surface-variant flex items-center justify-center text-[8px] font-bold">+3</div>
+</div>
+<span class="text-xs text-slate-500">4 minutes left</span>
+</div>
+</div>
+<div class="h-16 w-16 relative">
+<svg class="w-full h-full -rotate-90">
+<circle class="text-white/10" cx="32" cy="32" fill="transparent" r="28" stroke="currentColor" stroke-width="4"></circle>
+<circle class="text-primary-container" cx="32" cy="32" fill="transparent" r="28" stroke="currentColor" stroke-dasharray="176" stroke-dashoffset="44" stroke-width="4"></circle>
+</svg>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary-container" data-icon="restaurant">restaurant</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Trending Decisions Chips -->
+<div class="mt-section-margin w-full max-w-lg">
+<div class="font-label-caps text-label-caps text-slate-500 mb-4 tracking-widest text-left px-2">TRENDING TOPICS</div>
+<div class="flex flex-wrap gap-3">
+<div class="px-4 py-2 rounded-full bg-white/5 backdrop-blur-md border border-white/10 text-body-md hover:bg-primary-container hover:text-white transition-all cursor-pointer">Movie Night 🍿</div>
+<div class="px-4 py-2 rounded-full bg-white/5 backdrop-blur-md border border-white/10 text-body-md hover:bg-primary-container hover:text-white transition-all cursor-pointer">Weekend Trip ✈️</div>
+<div class="px-4 py-2 rounded-full bg-white/5 backdrop-blur-md border border-white/10 text-body-md hover:bg-primary-container hover:text-white transition-all cursor-pointer">New Console 🎮</div>
+<div class="px-4 py-2 rounded-full bg-white/5 backdrop-blur-md border border-white/10 text-body-md hover:bg-primary-container hover:text-white transition-all cursor-pointer">Tattoo Design 🖋️</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Shell -->
+<footer class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 h-20 pb-safe bg-slate-950/60 backdrop-blur-lg rounded-t-[24px] border-t border-white/10 shadow-[0_-4px_20px_rgba(188,19,254,0.15)]">
+<button class="flex flex-col items-center justify-center text-[#BC13FE] drop-shadow-[0_0_10px_rgba(188,19,254,0.8)] scale-110 transition-transform duration-200">
+<span class="material-symbols-outlined" data-icon="home" data-weight="fill" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest font-medium">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-500 hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest font-medium">New</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-500 hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-['Space_Grotesk'] text-[10px] uppercase tracking-widest font-medium">History</span>
+</button>
+</footer>
+</body></html>

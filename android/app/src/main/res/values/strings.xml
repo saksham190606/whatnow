@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">whatnow</string>
+    <string name="title_activity_main">whatnow</string>
+    <string name="package_name">com.whatnow.app</string>
+    <string name="custom_url_scheme">com.whatnow.app</string>
+</resources>
